@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <h1>Rock Paper Scissors</h1>
+        <p class="subtitle">Can you beat the computer?</p>
+
+        <!-- SCOREBOARD -->
+        <div class="scoreboard">
+
+            <div class="score-box player-box">
+                <span>YOU</span>
+                <h2 id="playerScore">0</h2>
+            </div>
+
+            <div class="score-box draw-box">
+                <span>DRAWS</span>
+                <h2 id="drawScore">0</h2>
+            </div>
+
+            <div class="score-box computer-box">
+                <span>COMPUTER</span>
+                <h2 id="computerScore">0</h2>
+            </div>
+
+        </div>
+
+        <!-- GAME STATUS -->
+        <div class="status" id="status">
+            Make your move!
+        </div>
+
+        <!-- CHOICES -->
+        <h3>Choose Your Move</h3>
+
+        <div class="choices">
+
+            <button class="choice" data-choice="rock">
+                <span>✊</span>
+                <p>Rock</p>
+            </button>
+
+            <button class="choice" data-choice="paper">
+                <span>✋</span>
+                <p>Paper</p>
+            </button>
+
+            <button class="choice" data-choice="scissors">
+                <span>✌️</span>
+                <p>Scissors</p>
+            </button>
+
+        </div>
+
+        <!-- RESULT -->
+        <div class="result-box">
+
+            <div class="player-result">
+                <span>You</span>
+                <h2 id="playerChoice">-</h2>
+            </div>
+
+            <div class="vs">VS</div>
+
+            <div class="computer-result">
+                <span>Computer</span>
+                <h2 id="computerChoice">-</h2>
+            </div>
+
+        </div>
+
+        <!-- MATCH HISTORY -->
+        <div class="history-section">
+            <h3>Match History</h3>
+            <div id="history">
+                <p class="empty-history">No matches played yet.</p>
+            </div>
+        </div>
+
+        <!-- RESET -->
+        <button id="resetBtn">Reset Game</button>
+
+        <p class="footer">Rock beats Scissors · Scissors beats Paper · Paper beats Rock</p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
